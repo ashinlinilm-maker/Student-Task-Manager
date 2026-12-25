@@ -23,4 +23,4 @@ Student Task Manager is a Python-based application that helps students organize 
    python -m streamlit run webapp.py
 
 ## Developed By
-Ashin Lini
+Ashin Lini L M
